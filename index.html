@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CutRecall | Client Memory Studio</title>
+        <link rel="stylesheet" href="/style.css">
+        <script src="/app.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <header>
+                <span class="brand">CUT<span>RECALL</span></span>
+                <span class="chip">LOCAL DEMO · FICTIONAL CLIENT</span></header>
+                <section class="intro"><p class="eyebrow">CLIENT MEMORY STUDIO / SAMPLE CAFÉ</p><h1>Don't send the edit<br>they already rejected<span>.</span></h1>
+                    <p>One client, two formats. See how an earlier approval changes the next review without turning it into a rule for every video.</p></section>
+                <section class="shots" aria-label="Opening shot concepts"><article class="shot logo"><div class="screen">SAMPLE<br><i>CAFÉ</i></div><p>01 / Logo-first opening</p></article><article class="shot product"><div class="screen" aria-hidden="true"><span class="splash"></span><span class="cup"></span></div><p>02 / Coffee-first opening</p></article></section>
+                <section class="teach" aria-label="Recorded approvals"><div><p class="eyebrow">01 / RETAIN</p><p>Record a confirmed decision from a previous review.</p></div><button id="learn-reel">Save Reel approval</button><button id="learn-display">Save Display approval</button></section>
+                <section class="controls" aria-label="Demo controls"><div><label for="format">02 / Current format</label><select id="format"><option value="reel">Paid Reel</option><option value="display">Silent in-store display</option><option value="story">Organic Story</option></select></div><div><label for="opening">Proposed opening</label><select id="opening"><option value="logo">Logo first</option><option value="product">Coffee first</option></select></div><button class="primary" id="compare">Compare reviews</button></section>
+                    <p id="status" role="status" aria-live="polite"></p><section class="results" aria-label="Review outcomes" aria-live="polite"><article><p class="eyebrow">MEMORY OFF</p><h2 id="baseline-title">Waiting for comparison</h2><p id="baseline-detail">No Hindsight call is made for this review.</p></article><article><p class="eyebrow">HINDSIGHT MEMORY ON</p><h2 id="live-title">Waiting for comparison</h2><p id="live-detail">Only retrieved feedback for this client and format can influence this review.</p><details id="evidence" hidden><summary id="source">Evidence</summary><p id="excerpt"></p></details></article></section>
+                <details class="custom"><summary>Try your own fictional approval</summary><form id="custom-form"><div class="controls"><div><label for="record-format">Format of earlier work</label><select id="record-format"><option value="reel">Paid Reel</option><option value="display">In-store display</option><option value="story">Organic Story</option></select></div><div><label for="record-opening">Approved opening</label><select id="record-opening"><option value="product">Coffee first</option><option value="logo">Logo first</option></select></div><div><label for="record-source">New source ID</label><input id="record-source" required maxlength="30" pattern="[A-Z][A-Z0-9\-]{2,29}" placeholder="STORY-301"></div><div class="full"><label for="record-reason">Why did the client approve it?</label><textarea id="record-reason" required minlength="8" maxlength="450" rows="2"></textarea></div><button type="submit" id="custom-submit">Retain decision</button></div></form></details>
+            <footer>Prototype · Human review required · Illustrations only: no videos uploaded or analyzed.</footer>
+        </main>
+    </body>
+</html>

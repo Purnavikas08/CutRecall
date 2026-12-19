@@ -1,0 +1,23 @@
+CutRecall live qualification — Dec 18, 2026 (IST)
+Hindsight 1.3.2 | PostgreSQL 18.7 / pgvector | local BGE embeddings | Node 24.24.0 | Chromium 158
+Fictional client decisions; real retain and recall over loopback.
+
+review reel 200 baseline  60ms
+review reel 200 unknown  197ms
+learn reel 200 retained REEL-104 219ms
+review reel 200 flag REEL-104 129ms
+review display 200 unknown  85ms
+learn display 200 retained DISPLAY-208 136ms
+review display 200 match DISPLAY-208 60ms
+review story 200 unknown  63ms
+review reel 200 flag REEL-104 103ms
+learn story 200 retained STORY-301 179ms
+review story 200 flag STORY-301 61ms
+learn reel 200 retained REEL-102 92ms
+review reel 200 conflict REEL-102,REEL-104 71ms
+learn __proto__ 400 Choose a demo format.  5ms
+learn reel 403 Cross-origin request denied.  3ms
+PASS: live Hindsight retain, recall, scope boundaries, persistence across app restart, novel decision, conflicting records, and input checks.
+PASS: real Chromium UI; first recall empty, live retain, changed recommendation, opposite format, no history, refresh, mobile width, no page errors.
+Browser also entered and retrieved a new fictional approval, STORY-999.
+Timings are from one development run, not a performance benchmark.
